@@ -91,7 +91,7 @@ export const waysToStart = [
     name: 'Landing page design',
     text: 'One landing page designed in Figma, for desktop and mobile.',
     includes: ['One page', 'Figma file', 'Desktop + mobile', '2 rounds of revisions', 'About 5 days'],
-    from: 'From €250',
+    from: '€250',
   },
   {
     id: 'app-screens',
@@ -100,7 +100,7 @@ export const waysToStart = [
     name: 'App screens',
     text: 'Up to 5 key app screens designed in Figma, such as onboarding, login, sign-up and one key flow.',
     includes: ['Up to 5 screens', 'Figma file', '2 rounds of revisions', 'About 5 days'],
-    from: 'From €250',
+    from: '€250',
   },
 ];
 
