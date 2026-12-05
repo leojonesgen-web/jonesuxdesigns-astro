@@ -3,31 +3,7 @@
  * Do not add facts, metrics, timelines or policies that haven't been approved.
  */
 import type { IconName } from '../components/Icon.astro';
-import type { ProblemIllustrationName } from '../components/ProblemIllustration.astro';
 import type { ProcessIllustrationName } from '../components/ProcessIllustration.astro';
-
-export const problems: { title: string; text: string; illustration: ProblemIllustrationName }[] = [
-  {
-    title: 'Onboarding & activation',
-    text: 'New users don’t quickly see what the product can do for them, get stuck setting it up, or leave before their first meaningful result.',
-    illustration: 'onboarding',
-  },
-  {
-    title: 'Complex AI workflows',
-    text: 'Users get lost in multi-step AI processes: where they are, what is happening and what to do next.',
-    illustration: 'workflow',
-  },
-  {
-    title: 'Information & product clarity',
-    text: 'Important information, features and actions are poorly organized or prioritized.',
-    illustration: 'clarity',
-  },
-  {
-    title: 'AI behavior & user control',
-    text: 'Users don’t understand what the AI is doing or why, can’t easily steer or correct it, and don’t know how to recover when it gets something wrong.',
-    illustration: 'control',
-  },
-];
 
 export const processSteps: {
   id: ProcessIllustrationName;
@@ -54,7 +30,7 @@ export const processSteps: {
     text: 'I organize information, map user flows, and create intuitive structures that simplify complex experiences.',
     focus: [
       'Information architecture and priorities',
-      'User flows, including where AI steps in and where people stay in control',
+      'User flows, including where people make key decisions',
       'What users need to see, decide or control at each step',
     ],
   },
@@ -82,7 +58,7 @@ export const processSteps: {
   },
 ];
 
-/** About / Why work with me: four strengths (condensed from the original six; no new claims). */
+/** About / Why work with me: strengths (no new claims). */
 export const strengths: { title: string; line: string; icon: IconName }[] = [
   {
     title: 'Clear structure',
@@ -99,72 +75,66 @@ export const strengths: { title: string; line: string; icon: IconName }[] = [
     line: 'Interfaces that hold up on desktop and mobile.',
     icon: 'devices',
   },
-  {
-    title: 'AI interaction thinking',
-    line: 'Clear status, feedback, control and correction around AI.',
-    icon: 'message',
-  },
 ];
 
 /**
- * Ways to Start: approachable entry points, ordered small → broader.
- * Pricing is shown as "starting from" (lower bound of the previously approved ranges);
- * final scope and price are agreed together.
+ * Ways to Start: two fixed-scope starter packages, designed in Figma only (no development).
+ * Anything beyond the listed scope is custom work, scoped and quoted separately.
  */
+export const starterPackage = { price: '€250', delivery: 'about 5 days', revisions: '2 rounds of revisions' };
+
 export const waysToStart = [
   {
-    id: 'ux-clarity-review',
+    id: 'landing-page-design',
     step: '01',
-    tag: 'Smallest first step',
-    name: 'UX Clarity Review',
-    text: 'A focused review of one important screen, flow or product experience. I identify friction, unclear decisions and UX problems, and point out clear opportunities to improve clarity and usability. An easy way to try working together without committing to a large project.',
-    from: 'Starting from €250',
+    tag: 'Fixed starter package',
+    name: 'Landing page design',
+    text: 'One landing page designed in Figma, for desktop and mobile.',
+    includes: ['One page', 'Figma file', 'Desktop + mobile', '2 rounds of revisions', 'About 5 days'],
+    from: 'From €250',
   },
   {
-    id: 'focused-product-flow',
+    id: 'app-screens',
     step: '02',
-    tag: 'One important journey',
-    name: 'Focused Product Flow',
-    text: 'A more substantial engagement focused on one important product journey, such as onboarding, activation, an important AI interaction or another critical product flow. The goal is to improve its structure, UX, interaction and interface.',
-    from: 'Starting from €600',
-  },
-  {
-    id: 'product-design-sprint',
-    step: '03',
-    tag: 'Broader engagement',
-    name: 'Product Design Sprint',
-    text: 'A broader engagement for an early-stage product that needs several connected flows, a more substantial UX/UI direction, or a larger product-design intervention than a single flow.',
-    from: 'Starting from €1,200',
+    tag: 'Fixed starter package',
+    name: 'App screens',
+    text: 'Up to 5 key app screens designed in Figma, such as onboarding, login, sign-up and one key flow.',
+    includes: ['Up to 5 screens', 'Figma file', '2 rounds of revisions', 'About 5 days'],
+    from: 'From €250',
   },
 ];
 
 export const consultation = {
   id: 'consultation',
-  name: 'Complimentary initial UX consultation',
-  text: 'A short initial conversation/review to understand your product, identify the main UX problem and determine whether working together makes sense. If you go ahead, scope and price are discussed based on your product.',
+  name: 'Free 15-minute fit call',
+  text: 'A short call to see whether a starter package fits your product. Prefer not to talk? Send your questions by message and I’ll answer async.',
 };
 
-/** Approved FAQ copy. */
+/** FAQ copy: the €250 fixed, Figma-only starter packages; custom work is separate. */
 export const faqs = [
   {
     q: 'What kind of products do you work on?',
-    a: 'Early-stage consumer (B2C) AI products, especially ones that are powerful but confusing for everyday users. Typical areas are onboarding and activation, complex AI flows, information and product clarity, helping users understand what the AI is doing, and user control, feedback, correction and recovery.',
+    a: 'Early-stage consumer (B2C) products. The starter packages cover a landing page, or key app screens such as onboarding, login, sign-up and one key flow.',
   },
   {
-    q: 'Do you work on existing products or new ones?',
-    a: 'Both. A UX Clarity Review looks at one important screen or flow in an existing product. A Focused Product Flow can improve an existing journey or design a new one. A Product Design Sprint covers a broader challenge across several connected flows.',
+    q: 'What do the starter packages include?',
+    a: 'Landing page design: one page, designed for desktop and mobile. App screens: up to 5 screens. Both are designed in Figma, include 2 rounds of revisions and take about 5 days. You receive the Figma file.',
   },
   {
     q: 'Are the prices fixed?',
-    a: 'No. The ways to start are starting points, not rigid scopes, and the prices shown are where they start. The engagement can be adjusted around the product, priorities, stage and actual problem, and scope and pricing remain open to discussion.',
+    a: 'Yes. Each starter package is €250 for the scope described. If you need more than that, for example more screens or pages, it’s custom work, scoped and quoted separately.',
+  },
+  {
+    q: 'Do you build or code the designs?',
+    a: 'No. The starter packages are design only, delivered as a Figma file that you or your developer can build from.',
   },
   {
     q: 'How do we get started?',
-    a: 'With a complimentary initial UX consultation: a short conversation/review to understand your product, identify the main UX problem and decide whether working together makes sense. If you go ahead, scope and price are discussed based on your product.',
+    a: 'With a free 15-minute fit call. If you prefer, send your questions by message instead and I’ll answer async.',
   },
   {
-    q: 'Does clicking Contact on one of the ways to start commit me to anything?',
-    a: 'No. It only starts a conversation. It doesn’t book, purchase or commit either of us to that option or the displayed price.',
+    q: 'Does clicking Contact on one of the packages commit me to anything?',
+    a: 'No. It only starts a conversation. It doesn’t book, purchase or commit either of us to anything.',
   },
   {
     q: 'How can I contact you?',
@@ -179,16 +149,16 @@ export const assistantTopics = [
     question: 'What does Leonard do?',
     keywords: ['who is', 'who are you', 'what does leonard do', 'what do you do', 'services', 'service', 'offer', 'designer', 'leonard', 'consumer', 'b2c'],
     answer:
-      'Leonard is a Product Designer helping early-stage consumer (B2C) AI startups turn powerful but confusing products into clear, intuitive experiences.',
-    link: { label: 'Where he can help', href: '#problems' },
+      'Leonard is a Product Designer for early-stage B2C products. He designs landing pages and app screens in Figma, offered as fixed-price starter packages.',
+    link: { label: 'See the packages', href: '#packages' },
   },
   {
-    id: 'problems',
-    question: 'What problems can he help with?',
-    keywords: ['problem', 'problems', 'onboarding', 'workflow', 'workflows', 'activation', 'user control', 'clarity', 'confusing', 'help with', 'correction', 'recovery', 'trust'],
+    id: 'packages',
+    question: 'What’s included in a package?',
+    keywords: ['included', 'include', 'includes', 'landing page', 'landing', 'app', 'screens', 'screen', 'onboarding', 'login', 'sign up', 'signup', 'figma', 'revisions', 'revision', 'deliver', 'delivery', 'days', 'mobile', 'desktop'],
     answer:
-      'Onboarding and activation, complex AI workflows, information and product clarity, and helping users understand what the AI is doing, stay in control, and correct or recover when it gets things wrong.',
-    link: { label: 'See the problems', href: '#problems' },
+      'Landing page design: one page in Figma, for desktop and mobile. App screens: up to 5 screens in Figma (for example onboarding, login, sign-up and one key flow). Both include 2 rounds of revisions and take about 5 days.',
+    link: { label: 'See the packages', href: '#packages' },
   },
   {
     id: 'work',
@@ -208,18 +178,18 @@ export const assistantTopics = [
   },
   {
     id: 'pricing',
-    question: 'How can we start, and what does it cost?',
-    keywords: ['price', 'prices', 'pricing', 'cost', 'costs', 'how much', 'package', 'packages', 'budget', 'rate', 'rates', '€', 'ways to start', 'review', 'sprint'],
+    question: 'What does it cost?',
+    keywords: ['price', 'prices', 'pricing', 'cost', 'costs', 'how much', 'package', 'packages', 'budget', 'rate', 'rates', '€', 'fixed', 'ways to start', 'custom'],
     answer:
-      'There are three ways to start: a UX Clarity Review (from €250), a Focused Product Flow (from €600) and a Product Design Sprint (from €1,200). They are starting points, not rigid scopes.',
-    link: { label: 'See ways to start', href: '#packages' },
+      'Each starter package is a fixed €250: Landing page design or App screens. Both are design only, in Figma. Anything beyond that scope is custom work, quoted separately.',
+    link: { label: 'See the packages', href: '#packages' },
   },
   {
     id: 'start',
     question: 'How do we start working together?',
-    keywords: ['get started', 'start', 'begin', 'consultation', 'complimentary', 'free', 'work together', 'working together', 'hire'],
+    keywords: ['get started', 'start', 'begin', 'call', 'fit call', 'free', 'work together', 'working together', 'hire', 'async', 'message', 'questions'],
     answer:
-      'With a complimentary initial UX consultation: a short conversation to understand your product, identify the main UX problem and see whether working together makes sense.',
+      'With a free 15-minute fit call. If you prefer, send your questions by message instead and he’ll answer async.',
     link: { label: 'Contact options', href: '#contact' },
   },
 ];

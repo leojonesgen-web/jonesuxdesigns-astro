@@ -97,8 +97,8 @@ export const projects: Project[] = [
   {
     slug: 'filelens',
     title: 'FileLens',
-    category: 'AI-powered file management',
-    summary: 'AI-powered file and storage-management work.',
+    category: 'Landing Page Design',
+    summary: 'A landing page for a file and storage-management product.',
     image: filelens,
     imageAlt: 'FileLens website shown on a laptop screen',
     group: 'broader',

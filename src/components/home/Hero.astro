@@ -2,7 +2,7 @@
 /**
  * Hero: typography-led split with Leonard's cut-out photo standing directly on the section
  * (no frame; the bottom of the photo sits exactly on the hero's bottom edge), blue shapes behind
- * him, three floating "where I can help" chips, and a huge, very faint "B2C AI" behind everything.
+ * him, three floating chips naming the starter offer, and a huge, very faint "B2C" behind everything.
  * Tablet/phone: text only, no photo or chips; the background word scales down.
  */
 import Button from '../Button.astro';
@@ -13,16 +13,16 @@ import { contactHref } from '../../data/site';
 ---
 
 <section class="hero" id="top" aria-labelledby="hero-title">
-  <div class="hero__word" aria-hidden="true">B2C AI</div>
+  <div class="hero__word" aria-hidden="true">B2C</div>
   <div class="container hero__inner">
     <div class="hero__copy">
       <p class="eyebrow">Product Designer</p>
       <h1 class="hero__title" id="hero-title">
-        I design clearer experiences for <span class="hero__accent">B2C AI products.</span>
+        I design clearer experiences for <span class="hero__accent">B2C products.</span>
       </h1>
       <p class="hero__lead">
-        I help early-stage consumer AI startups turn complex ideas and AI-powered features into
-        clear, intuitive products people can understand and use.
+        I help early-stage B2C startups turn their ideas into clear, intuitive landing pages and
+        app screens, designed in Figma for desktop and mobile.
       </p>
       <div class="hero__actions">
         <Button href="#work" size="lg">View selected work <Icon name="arrow-right" size={18} /></Button>
@@ -60,24 +60,24 @@ import { contactHref } from '../../data/site';
         loading="eager"
         fetchpriority="high"
       />
-      <ul class="hero__chips" aria-label="Where I can help">
+      <ul class="hero__chips" aria-label="What I design">
         <li class="hero__chip hero__chip--1">
           <span class="hero__chip-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M19 8v6M22 11h-6" /></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 9h18M7 13h6M7 16h4" /></svg>
           </span>
-          Onboarding &amp; activation
+          Landing page design
         </li>
         <li class="hero__chip hero__chip--2">
           <span class="hero__chip-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2" /><path d="M7 11v4a2 2 0 0 0 2 2h4" /><rect x="13" y="13" width="8" height="8" rx="2" /></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2" /></svg>
           </span>
-          Complex AI workflows
+          App screens
         </li>
         <li class="hero__chip hero__chip--3">
           <span class="hero__chip-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4" /></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="11" rx="1.5" /><path d="M6 19h6" /><rect x="17" y="9" width="5" height="10" rx="1" /></svg>
           </span>
-          AI behavior &amp; user control
+          Desktop + mobile
         </li>
       </ul>
     </div>

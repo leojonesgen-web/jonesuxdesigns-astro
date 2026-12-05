@@ -16,13 +16,11 @@ const person = {
   '@id': ids.person,
   name: site.ownerFullName,
   jobTitle: 'Product Designer',
-  // Same wording as the portfolio assistant's approved answer.
-  description:
-    'Product Designer helping early-stage consumer (B2C) AI startups turn powerful but confusing products into clear, intuitive experiences.',
+  description: site.role,
   url: `${ORIGIN}/`,
   email: `mailto:${contact.email}`,
   sameAs: [contact.linkedinUrl],
-  knowsAbout: ['Product design', 'UX design', 'UI design', 'Consumer (B2C) AI products'],
+  knowsAbout: ['Product design', 'UX design', 'UI design', 'Landing page design', 'App design'],
 };
 
 const website = {
